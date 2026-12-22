@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Obsidian: per-device UI state and caches (settings in .obsidian/ are kept)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
