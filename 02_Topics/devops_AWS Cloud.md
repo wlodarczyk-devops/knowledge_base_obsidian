@@ -75,4 +75,4 @@ Everything in the vault about Amazon Web Services. Almost all of it comes from t
 -
 
 ## Related
-[[Security & Hacking]] · [[Networks & SysAdmin]] · [[devops_MLOps]]
+[[Security & Hacking]] · [[Networks & SysAdmin]] · [[devops_MLOps]] · [[devops_re-invent_2026|devops_re:invent_2026]]

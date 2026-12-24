@@ -19,6 +19,7 @@ A curated DevOps / Cloud Engineer reading map built from everything in this vaul
 - [[devops_Observability & Performance]] (32 articles)
 - [[devops_Databases & Storage]] (37 articles)
 - [[devops_AWS Cloud]]
+- [[devops_re-invent_2026|devops_re:invent_2026]] – AWS re:Invent 2026 news (from the web)
 - [[devops_Multi-Cloud]] (42 articles)
 - [[devops_MLOps]]
 - [[devops_War Stories & History]] (37 articles)
