@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_Networking
@@ -36,6 +36,7 @@ Networking from the wire up: TCP/IP, DNS, HTTP/QUIC, SSH tunnels, VPNs (WireGuar
 - [[2020-11-14]] [Iptables Essentials: Common Firewall Rules and Commands](https://github.com/trimstray/iptables-essentials)
 - [[PagedOut_005.pdf#page=20|Misusing XDP to make a KV Store]] – bah · [[Paged Out 05]]
 - [[PagedOut_002_beta2.pdf#page=39|NLINLINE: network configuration must be simple, inlined and via]] – Renzo (rd235) Davoli/V² team · [[Paged Out 02]]
+- [[PagedOut_010.pdf#page=73|Syscall Sidequest: TCP Fast Open]] – 4n4s4zi · [[Paged Out 10]] — *TFO sends data in the SYN without calling connect(), which slips past syscall-based rules (Falco, AppArmor/SELinux)*
 
 ### DNS
 - [[2026-04-28]] [It's Not Always DNS: Exploring How Name Resolution Works](https://cefboud.com/posts/dns-name-resolution-deep-dive-internals/)

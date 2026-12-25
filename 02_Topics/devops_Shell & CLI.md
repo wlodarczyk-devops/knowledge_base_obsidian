@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_Shell & CLI
@@ -27,6 +27,7 @@ Getting more out of the terminal: bash, sed/awk/grep, git, curl/rsync, and how t
 - [[PagedOut_008.pdf#page=49|Arbitrary-Length Full Adder … in sed]] – Mariusz (Emsi) Woloszyn · [[Paged Out 08]]
 - [[PagedOut_006.pdf#page=68|Bash: Bypassing Command Restrictions with Obfuscated Commands]] – Anis Hamdi · [[Paged Out 06]]
 - [[PagedOut_004_beta1.pdf#page=47|Bash Techniques to bypass a WAF!]] – Stephen Huggard · [[Paged Out 04]]
+- [[PagedOut_010.pdf#page=46|Command Line Parsing as a Cross-Language Idiom]] – Jos'h Fuller · [[Paged Out 10]] — *one argument-parsing pattern you can type from memory in any language*
 
 ### Everyday tools
 - [[PagedOut_001_beta1.pdf#page=64|Rsync - the new cp]] – Bartosz Sądel · [[Paged Out 01]]

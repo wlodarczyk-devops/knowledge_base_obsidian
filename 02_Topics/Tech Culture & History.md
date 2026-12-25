@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Tech Culture & History
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Essays and history: the 'Food for Thought' section, computing history, digital hygiene, free software and AI's effect on careers.
 
-**17 Paged Out! articles** across 7 issues (#2: 1, #4: 1, #5: 1, #6: 1, #7: 2, #8: 5, #9: 6).
+**18 Paged Out! articles** across 8 issues (#2: 1, #4: 1, #5: 1, #6: 1, #7: 2, #8: 5, #9: 6, #10: 1).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -47,4 +47,7 @@ Essays and history: the 'Food for Thought' section, computing history, digital h
 - [[PagedOut_009.pdf#page=29|LLMs are Killing IT Careers ... but not the way everyone thinks]] – Kenny Wolf *(Food for Thought)*
 - [[PagedOut_009.pdf#page=38|Computer-assisted mathematical proofs before AI-era]] – Maciej Ficek *(History)*
 - [[PagedOut_009.pdf#page=39|The Curious Case of Michael Guidry]] – Szymon Morawski *(History)*
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=26|Being There]] – Will Sinatra *(Food for Thought)*
 

@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Retro & Demoscene
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Old hardware and the demoscene: NES/Game Boy/Atari/Commodore hacking, 4K intros, size-optimised linkers and software archaeology (e.g. the Tempest sources).
 
-**18 Paged Out! articles** across 7 issues (#1: 2, #4: 4, #5: 1, #6: 2, #7: 4, #8: 4, #9: 1).
+**23 Paged Out! articles** across 8 issues (#1: 2, #4: 4, #5: 1, #6: 2, #7: 4, #8: 4, #9: 1, #10: 5).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -48,4 +48,11 @@ Old hardware and the demoscene: NES/Game Boy/Atari/Commodore hacking, 4K intros,
 
 ### [[Paged Out 09]]
 - [[PagedOut_009.pdf#page=57|Heart Dash]] – Mariusz "Emsi" Wołoszyn *(Retro)*
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=24|Squeezing a Rust + wgpu engine into a 494KB WASM binary]] – Michal Klos *(Demoscene)*
+- [[PagedOut_010.pdf#page=56|Develop a mini game with Lua 5.3 on a Game Boy Advance]] – Daniele "Mte90" Scasciafratte *(Retro)*
+- [[PagedOut_010.pdf#page=58|Eighteen sectors in a nine-sector track]] – Ange 'Corkami' Albertini *(Retro)*
+- [[PagedOut_010.pdf#page=59|Infinite $$$ Glitch in The Aethra Chronicles]] – Gynvael Coldwind *(Retro)*
+- [[PagedOut_010.pdf#page=60|URIDIUM/DREADNOUGHT/ASSEMBLY]] – Rob Hogan *(Retro)*
 

@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Networks & SysAdmin
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Networking protocols and running systems: Nmap scripting, TLS, DNS, VPNs, XDP, FTP, SSH hardening, backups, Kubernetes and NixOS.
 
-**22 Paged Out! articles** across 7 issues (#1: 2, #2: 3, #3: 7, #5: 1, #6: 3, #7: 2, #8: 4).
+**23 Paged Out! articles** across 8 issues (#1: 2, #2: 3, #3: 7, #5: 1, #6: 3, #7: 2, #8: 4, #10: 1).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -52,4 +52,7 @@ Networking protocols and running systems: Nmap scripting, TLS, DNS, VPNs, XDP, F
 - [[PagedOut_008.pdf#page=40|NTP-over-HTTP]] – Michał Nazarewicz *(Networks)*
 - [[PagedOut_008.pdf#page=41|TAILSCALE: easy open-source VPN]] – Fabio Carletti deuPassoDeTreia *(Networks)*
 - [[PagedOut_008.pdf#page=90|Securing SSH keys: ssh-tpm-agent]] – Morten Linderud *(SysAdmin)*
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=78|The Deletion Circuit-Breaker]] – Loreweavr *(SysAdmin)*
 

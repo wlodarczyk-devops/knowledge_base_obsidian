@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_CI-CD & Supply Chain
@@ -28,6 +28,7 @@ Pipelines and the software supply chain: CI basics, GitHub Actions pitfalls, pac
 - [[2023-02-03]] [Implementing Nuclei into your GitHub CI/CD pipelines](https://blog.projectdiscovery.io/implementing-nuclei-into-your-github-ci-cd-for-scanning-live-web-applications/)
 - [[2026-11-22]] [Tutorial: Security scanning in air-gapped environments](https://about.gitlab.com/blog/tutorial-security-scanning-in-air-gapped-environments/)
 - [[2021-11-16]] [Fully open-source security audit for project dependencies based on known vulnerabilities and advisorie](https://github.com/AppThreat/dep-scan)
+- [[PagedOut_010.pdf#page=54|Wrangling environment variables (as boot time dependencies)]] – Benjamin Wil · [[Paged Out 10]] — *a missing TZDIR on new servers breaks production; check env vars at boot*
 
 ### GitHub Actions
 - [[PagedOut_006.pdf#page=71|Catching GitHub Actions security fails with zizmor]] – William Woodruff · [[Paged Out 06]]

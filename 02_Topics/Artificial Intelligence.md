@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Artificial Intelligence
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Machine learning and LLMs in practice and in security: using LLMs for fuzzing, code review, CTF solving and threat intelligence, attacks on ML tooling (pickle/serialization, LangChain), local models and agents. Absent from early issues, AI grows quickly from #3 onward.
 
-**29 Paged Out! articles** across 6 issues (#3: 2, #5: 1, #6: 6, #7: 6, #8: 8, #9: 6).
+**30 Paged Out! articles** across 7 issues (#3: 2, #5: 1, #6: 6, #7: 6, #8: 8, #9: 6, #10: 1).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -57,4 +57,7 @@ Machine learning and LLMs in practice and in security: using LLMs for fuzzing, c
 - [[PagedOut_009.pdf#page=13|Tag-Guided Writeup Augmentation for LLM Crypto CTF Solving]] – Artur Grochal
 - [[PagedOut_009.pdf#page=14|The cuBLAS transposition trick]] – Jędrzej Maczan
 - [[PagedOut_009.pdf#page=15|Trust Me, I am Compiled]] – Marco Constantino
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=34|I forced cheap LLMs to do the Human Shader challenge]] – Gynvael Coldwind
 

@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Paged Out!
@@ -17,6 +17,7 @@ Free zine of **one-page technical articles** (programming, hacking, reverse engi
 - [[Paged Out 07]] – released late 2025 (estimated), 57 articles
 - [[Paged Out 08]] – released early 2026 (estimated), 77 articles
 - [[Paged Out 09]] – released 2026 (estimated), 74 articles
+- [[Paged Out 10]] – released 2026-12, 64 articles
 
 ## Browse by topic
 - [[Reverse Engineering]]

@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Low-level & OS Internals
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Assembly, CPU details and operating-system internals: x86 instruction encoding, page faults, syscalls, allocators, Windows/macOS/Linux internals.
 
-**22 Paged Out! articles** across 8 issues (#1: 3, #2: 5, #4: 1, #5: 3, #6: 4, #7: 1, #8: 3, #9: 2).
+**34 Paged Out! articles** across 9 issues (#1: 3, #2: 5, #4: 1, #5: 3, #6: 4, #7: 1, #8: 3, #9: 2, #10: 12).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -54,4 +54,18 @@ Assembly, CPU details and operating-system internals: x86 instruction encoding, 
 ### [[Paged Out 09]]
 - [[PagedOut_009.pdf#page=40|Empty capabilities (not really)]] – Enrique Soriano-Salvador *(OS Internals)*
 - [[PagedOut_009.pdf#page=41|An Unexpected Computer]] – Nicolas Seriot *(OS Internals)*
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=10|8kto: Synthesizing Constants in an 8-bit Fixed-Width ISA]] – wh0crypt *(Assembly)*
+- [[PagedOut_010.pdf#page=11|A JIT Compiler in 30 Lines of C]] – Dr. Sapna V M, Prajwal Chowdary M, Prasad Honnavalli *(Assembly)*
+- [[PagedOut_010.pdf#page=12|Epson HX-20 Assembly Programming]] – Kjetil Erga *(Assembly)*
+- [[PagedOut_010.pdf#page=13|Optimizing a RISC-V Decoder]] – Zeyi Xu *(Assembly)*
+- [[PagedOut_010.pdf#page=14|the world’s slowest assembly instruction]] – xoreaxeaxeax *(Assembly)*
+- [[PagedOut_010.pdf#page=15|x86->RISC-V Cheat Sheet]] – J. 'akses' Burger *(Assembly)*
+- [[PagedOut_010.pdf#page=36|DLL Injection into Protected Procs]] – Levi Cailleret *(OS Internals)*
+- [[PagedOut_010.pdf#page=37|Evading the ETW Threat Intelligence APC Sensor]] – Upayan *(OS Internals)*
+- [[PagedOut_010.pdf#page=38|VLC as root and the magic sed]] – Enrique Soriano-Salvador *(OS Internals)*
+- [[PagedOut_010.pdf#page=40|Windows Namespaces: Lost Story]] – pwn2nice *(OS Internals)*
+- [[PagedOut_010.pdf#page=41|Windows Sockets: Good, Bad, Very Ugly]] – pwn2nice *(OS Internals)*
+- [[PagedOut_010.pdf#page=43|418 - I'm a Teafault]] – Artur Augustyniak *(OS Internals)*
 

@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_Databases & Storage
@@ -65,6 +65,7 @@ PostgreSQL and friends, running databases on Kubernetes, filesystems and disks, 
 - [[2023-10-29]] [Nine Ways to Lose Data Using Serverless Without Even Knowing It](https://www.serverlesslife.com/Nine_Ways_How_to_Lose_Data_Using_Serverless_Without_Even_Knowing.html)
 - [[2024-09-04]] [Exploiting Enterprise Backup Software For Privilege Escalation: Part One](https://northwave-cybersecurity.com/exploiting-enterprise-backup-software-for-privilege-escalation-part-one)
 - [[2025-07-25]] [When Backups Open Backdoors: Accessing Sensitive Cloud Data via "Synology Active Backup for Microsoft 365"](https://modzero.com/en/blog/when-backups-open-backdoors-synology-active-backup-m365/)
+- [[PagedOut_010.pdf#page=78|The Deletion Circuit-Breaker]] – Loreweavr · [[Paged Out 10]] — *a Google Drive desktop client deletes a 494 GB cloud mirror; why sync is not a backup*
 
 ## My notes
 - 

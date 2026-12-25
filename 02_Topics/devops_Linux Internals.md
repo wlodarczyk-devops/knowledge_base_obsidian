@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_Linux Internals
@@ -48,6 +48,7 @@ How Linux really works under the hood: processes, memory, syscalls, ELF binaries
 - [[PagedOut_002_beta2.pdf#page=41|What If - We tried to malloc infinitely?]] – Poda · [[Paged Out 02]]
 - [[PagedOut_002_beta2.pdf#page=21|Super Simple but Efficient C Allocator]] – Agoston Szepessy · [[Paged Out 02]]
 - [[2025-01-26]] [Everything About Memory Allocators: Write A Simple Memory Allocator](https://mohitmishra786.github.io/chessman/2024/11/24/Everything-About-Memory-Allocators-Write-a-simple-memory-allocator.html)
+- [[PagedOut_010.pdf#page=43|418 - I'm a Teafault]] – Artur Augustyniak · [[Paged Out 10]] — *resolving page faults in userspace (userfaultfd) by fetching pages over HTTP*
 
 ### eBPF & io_uring
 - [[2020-11-27]] [How io_uring and eBPF Will Revolutionize Programming in Linux](https://www.scylladb.com/2020/05/05/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/)
@@ -75,6 +76,7 @@ How Linux really works under the hood: processes, memory, syscalls, ELF binaries
 - [[PagedOut_002_beta2.pdf#page=62|Deprecating set-uid - Capability DO]] – D/V²team · [[Paged Out 02]]
 - [[PagedOut_009.pdf#page=40|Empty capabilities (not really)]] – Enrique Soriano-Salvador · [[Paged Out 09]]
 - [[2025-07-01]] [The Journey of Bypassing Ubuntu’s Unprivileged Namespace Restriction](https://u1f383.github.io/linux/2025/06/26/the-journey-of-bypassing-ubuntus-unprivileged-namespace-restriction.html)
+- [[PagedOut_010.pdf#page=38|VLC as root and the magic sed]] – Enrique Soriano-Salvador · [[Paged Out 10]] — *VLC refuses to run as root; `sed s/geteuid/getppid/` on the ELF binary fixes it, and the article explains why*
 
 ### Build your own Linux / kernel
 - [[2020-12-03]] [Busybox-based Linux distro from scratch](https://re-ws.pl/2020/11/busybox-based-linux-distro-from-scratch/)

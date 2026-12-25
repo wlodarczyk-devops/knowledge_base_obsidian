@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Reverse Engineering
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Understanding how compiled software, firmware and file formats work without the source code. In Paged Out! this goes from beginner tooling (radare2, Ghidra, Frida, GDB scripting) to obfuscation and anti-RE tricks, decompiler internals (FLIRT signatures, Sleigh) and game and copy-protection archaeology.
 
-**51 Paged Out! articles** across 9 issues (#1: 8, #2: 6, #3: 6, #4: 5, #5: 4, #6: 4, #7: 4, #8: 4, #9: 10).
+**55 Paged Out! articles** across 10 issues (#1: 8, #2: 6, #3: 6, #4: 5, #5: 4, #6: 4, #7: 4, #8: 4, #9: 10, #10: 4).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -85,4 +85,10 @@ Understanding how compiled software, firmware and file formats work without the 
 - [[PagedOut_009.pdf#page=66|Tiny Tracer for x86]] – Sebastian Eisenreich-Dietz
 - [[PagedOut_009.pdf#page=67|Turbo Pascal 7 Overlays]] – Gynvael Coldwind
 - [[PagedOut_009.pdf#page=68|Under the microscope: Medal of Honor: Underground (PlayStation)]] – Bo Bayles
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=62|Impossible Disassembly: Breaking disassembles interpretation]] – Z3bra
+- [[PagedOut_010.pdf#page=63|The DWARF Virtual Machine]] – Dr Sapna V M
+- [[PagedOut_010.pdf#page=64|The Last 5% Problem of Rewriting Software with AI]] – Xusheng Li
+- [[PagedOut_010.pdf#page=65|Vectorized S-Box for Obfuscation]] – Calle "ZetaTwo" Svensson
 

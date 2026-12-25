@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_Security Hardening
@@ -76,6 +76,7 @@ Defending the servers you run: Linux hardening, SSH (more interesting than it lo
 - [[2024-12-01]] [GRUB LUKS Bypass and Dump](https://remyhax.xyz/posts/luks-vm-dump/)
 - [[2024-12-03]] [Bootkitty: Analyzing the first UEFI bootkit for Linux](https://www.welivesecurity.com/en/eset-research/bootkitty-analyzing-first-uefi-bootkit-linux/)
 - [[PagedOut_008.pdf#page=88|Stack Clashing the GRUB2 Bootloader]] – bah · [[Paged Out 08]]
+- [[PagedOut_010.pdf#page=67|Bypassing UEFI/BIOS password enforcement via BootNext]] – Beatriz Fresno Naumova · [[Paged Out 10]] — *WinRE's "Use a device" writes BootNext, skipping the firmware admin-password check*
 
 ### Detection, honeypots & labs
 - [[2023-12-06]] [ved-ebpf: Kernel Exploit and Rootkit Detection using eBPF](https://securityonline.info/ved-ebpf-kernel-exploit-and-rootkit-detection-using-ebpf/)
@@ -89,6 +90,8 @@ Defending the servers you run: Linux hardening, SSH (more interesting than it lo
 - [[2020-11-05]] [The Art of the Honeypot Account: Making the Unusual Look Normal](https://www.hub.trimarcsecurity.com/post/the-art-of-the-honeypot-account-making-the-unusual-look-normal)
 - [[PagedOut_004_beta1.pdf#page=48|Building a portable blue team home lab]] – Marko Andrejić · [[Paged Out 04]]
 - [[2023-01-04]] [What Is Zero Trust, And Why It’s Old New](https://itnext.io/what-is-zero-trust-and-why-its-old-news-deed1cb1a2d7)
+- [[PagedOut_010.pdf#page=73|Syscall Sidequest: TCP Fast Open]] – 4n4s4zi · [[Paged Out 10]] — *a blind spot in eBPF/syscall-based monitors (Falco, Tetragon, Tracee)*
+- [[PagedOut_010.pdf#page=70|KQL When bin() is Not Enough]] – Jędrzej Kowalski · [[Paged Out 10]] — *fixed time bins miss bursts that cross a boundary; use sliding windows*
 
 ### Big picture
 - [[2025-06-01]] [The Path to Memory Safety is Inevitable](https://hardenedlinux.org/blog/2025-05-07-the-path-to-memory-safety-is-inevitable/)

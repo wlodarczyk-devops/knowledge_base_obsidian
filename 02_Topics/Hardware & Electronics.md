@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Hardware & Electronics
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Hands-on hardware: custom keyboards (QMK), serial/UART cheat sheets, NFC, CAN bus, FPGAs, hardware trojans and repurposing old devices.
 
-**33 Paged Out! articles** across 9 issues (#1: 7, #2: 1, #3: 4, #4: 2, #5: 2, #6: 6, #7: 5, #8: 3, #9: 3).
+**36 Paged Out! articles** across 10 issues (#1: 7, #2: 1, #3: 4, #4: 2, #5: 2, #6: 6, #7: 5, #8: 3, #9: 3, #10: 3).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -67,4 +67,9 @@ Hands-on hardware: custom keyboards (QMK), serial/UART cheat sheets, NFC, CAN bu
 - [[PagedOut_009.pdf#page=21|Your Car Is Watching You: How Camera Pixels Cross Meters of Cable Into Linux]] – akandr *(Electronics)*
 - [[PagedOut_009.pdf#page=35|Edge AI on old mining silicon: LLMs and Diffusion on 16 GB AMD APU]] – akandr *(Hardware)*
 - [[PagedOut_009.pdf#page=37|The Subpixel Zoo]] – Agatha Mallett *(Hardware)*
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=29|How Robots Work]] – Ben Katz *(Hardware)*
+- [[PagedOut_010.pdf#page=31|Teaching a Trackball to Fly]] – Borys Kabakov *(Hardware)*
+- [[PagedOut_010.pdf#page=32|The PS5-Based AMD APU Board BC-250 Runs ROCm Now]] – Artur Andrzejczak *(Hardware)*
 

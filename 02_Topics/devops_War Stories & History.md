@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_War Stories & History
@@ -26,6 +26,7 @@ Stories, postmortems and computing history: the material that makes you a better
 - [[2026-05-22]] [The 429 Microsoft Graph Mystery](https://www.r-tec.net/r-tec-blog-the-429-microsoft-graph-mystery.html)
 - [[2023-11-18]] [We have a CPU mystery!](https://lock.cmpxchg8b.com/reptar.html)
 - [[2026-01-11]] [Football, Power, and Censorship: How La Liga Broke the Spanish Internet](https://daniel.es/blog/cloudflare-vs-la-liga/)
+- [[PagedOut_010.pdf#page=78|The Deletion Circuit-Breaker]] – Loreweavr · [[Paged Out 10]]
 
 ### Bugs with a story
 - [[2021-08-01]] [The Best Debugging Story I’ve Ever Heard](https://patrickthomson.tumblr.com/post/2499755681/the-best-debugging-story-ive-ever-heard)
@@ -60,6 +61,7 @@ Stories, postmortems and computing history: the material that makes you a better
 - [[PagedOut_009.pdf#page=45|Linux in a Pixel Shader]] – pi · [[Paged Out 09]]
 - [[2021-04-07]] [Microsoft is now submerging servers into liquid baths](https://www.theverge.com/2021/4/6/22369609/microsoft-server-cooling-liquid-immersion-cloud-racks-data-centers)
 - [[PagedOut_001_beta1.pdf#page=19|Let Your Server Anwser the Phone]] – Cleverpony · [[Paged Out 01]]
+- [[PagedOut_010.pdf#page=14|the world’s slowest assembly instruction]] – xoreaxeaxeax · [[Paged Out 10]]
 
 ### Career & craft
 - [[PagedOut_009.pdf#page=27|Go Get a Garden Server]] – Paul Hinze · [[Paged Out 09]]

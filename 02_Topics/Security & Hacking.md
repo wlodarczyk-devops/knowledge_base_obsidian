@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Security & Hacking
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Offensive and defensive security, the largest theme across Paged Out!. It covers exploitation techniques (ROP/SROP, format strings, kernel UAF, KASLR leaks), web bugs (XSS, SQLi, browser permissions), supply-chain and CI attacks (XZ, GitHub Actions), malware and phishing analysis, and blue-team work (detection engineering, honeypots, EDR).
 
-**115 Paged Out! articles** across 9 issues (#1: 14, #2: 11, #3: 10, #4: 15, #5: 10, #6: 13, #7: 10, #8: 13, #9: 19).
+**126 Paged Out! articles** across 10 issues (#1: 14, #2: 11, #3: 10, #4: 15, #5: 10, #6: 13, #7: 10, #8: 13, #9: 19, #10: 11).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -150,6 +150,18 @@ Offensive and defensive security, the largest theme across Paged Out!. It covers
 - [[PagedOut_009.pdf#page=87|badassMode, guest, U.htm - silly BAS bugs]] – Gjoko Krstic *(Security/Hacking)*
 - [[PagedOut_009.pdf#page=89|sandboxec: Practical command sandboxing for AI agents]] – Dwi (dw1) Siswanto *(Security/Hacking)*
 
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=66|A tiny token puzzle]] – Anders Märak Leffler *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=67|Bypassing UEFI/BIOS password enforcement via BootNext]] – Beatriz Fresno Naumova *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=68|Disarming a Home Alarm With a Recorded Packet]] – z *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=69|Hacking POS System for Fun and Profit (Migration)]] – sydiepus *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=70|KQL When bin() is Not Enough]] – Jędrzej Kowalski *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=71|MOLE - A Binary Ninja Plugin for Static Taint Analysis]] – Damian Pfammatter *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=72|Printf is Turing-Complete]] – Dr. Sapna V M, Prajwal Chowdary M, Prasad Honnavalli *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=73|Syscall Sidequest: TCP Fast Open]] – 4n4s4zi *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=74|The Bug That Wasn’t a Vulnerability]] – Ted "Tedsig42" Kouhouenou, Melon "Leemoon42" Kouhouenou *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=75|The Reality of Data Removal Services]] – Haris Qazi *(Security/Hacking)*
+- [[PagedOut_010.pdf#page=76|The role of symbolic execution in security (aka How to leverage math to rob a bank)]] – João Videira *(Security/Hacking)*
 
 ## Related
 - [[News and Links digest (Nieuport)]] – ongoing feed of security research links

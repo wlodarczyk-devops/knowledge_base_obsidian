@@ -1,6 +1,6 @@
 ---
 type: topic
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # Programming
@@ -8,7 +8,7 @@ updated: 2026-12-21
 ## Overview
 Language tricks, performance and code craft: code golf and quines, language internals (CPython, C/C++ UB, Rust, Go), compilers and parsers, algorithms and small game engines. The most common category in Paged Out!.
 
-**147 Paged Out! articles** across 9 issues (#1: 17, #2: 28, #3: 17, #4: 13, #5: 14, #6: 9, #7: 11, #8: 22, #9: 16).
+**157 Paged Out! articles** across 10 issues (#1: 17, #2: 28, #3: 17, #4: 13, #5: 14, #6: 9, #7: 11, #8: 22, #9: 16, #10: 10).
 
 ## Key ideas
 - *(Fill in as you read articles, or ask Claude to synthesize from specific articles.)*
@@ -181,4 +181,16 @@ Language tricks, performance and code craft: code golf and quines, language inte
 - [[PagedOut_009.pdf#page=54|The Hamburger Database Design Pattern]] – Corentin Plouët
 - [[PagedOut_009.pdf#page=55|Using llama-index for a RAG with your own emails (for privacy)]] – Daniele Mte90 Scasciafratte
 - [[PagedOut_009.pdf#page=56|When Passing Wins]] – Xusheng Li
+
+### [[Paged Out 10]]
+- [[PagedOut_010.pdf#page=6|Image compression using Singular Value Decomposition]] – Tomáš Roun *(Algorithms)*
+- [[PagedOut_010.pdf#page=8|Under the microscope: Monopoly (Sega Genesis)]] – Bo Bayles *(Algorithms)*
+- [[PagedOut_010.pdf#page=28|Hackceler8: Hacking console games for fun and profit]] – Erik Varga, Mateusz Lenik *(GameDev)*
+- [[PagedOut_010.pdf#page=45|Bake Your Cake And Not Eat It]] – Irfan Ali
+- [[PagedOut_010.pdf#page=46|Command Line Parsing as a Cross-Language Idiom]] – Jos'h Fuller
+- [[PagedOut_010.pdf#page=48|Embedding Lua in Nim]] – Will Sinatra
+- [[PagedOut_010.pdf#page=49|How fast does the vector grow?]] – Maciej Ficek
+- [[PagedOut_010.pdf#page=50|Surviving porting old code to new API: a recipe]] – Kevin Ottens
+- [[PagedOut_010.pdf#page=53|When you have to sort, sort. Otherwise shuffle.]] – Corentin Plouët
+- [[PagedOut_010.pdf#page=54|Wrangling environment variables (as boot time dependencies)]] – Benjamin Wil
 

@@ -26,7 +26,7 @@ topics:
 Part of [[Paged Out!]] · PDF: [[PagedOut_009.pdf]] · 74 articles
 
 ## Summary
-The latest issue in the collection. Reverse engineering is strong here (FLIRT signatures, Ghidra type recovery, TLS secrets in memory, Turbo Pascal overlays, x86 opcode entropy), and Security is the largest section: EDR introspection, detection engineering in KQL, Android screen-reader isolation bypass, interviewing North Korean IT workers and sandboxing AI agents. AI articles include LLMs solving CTFs, and the essays reflect on AI and careers.
+Reverse engineering is strong here (FLIRT signatures, Ghidra type recovery, TLS secrets in memory, Turbo Pascal overlays, x86 opcode entropy), and Security is the largest section: EDR introspection, detection engineering in KQL, Android screen-reader isolation bypass, interviewing North Korean IT workers and sandboxing AI agents. AI articles include LLMs solving CTFs, and the essays reflect on AI and careers.
 
 > [!note] How this summary was made
 > Based on the editorial and the full article index. Individual articles are not summarized yet: ask Claude to *"summarize the X article from Paged Out 09"* for a deep dive.

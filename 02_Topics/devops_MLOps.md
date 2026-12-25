@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-21
+updated: 2026-12-26
 ---
 
 # devops_MLOps
@@ -25,6 +25,7 @@ Running machine-learning systems in practice: packaging, serving and scaling mod
 - [[PagedOut_009.pdf#page=55|Using llama-index for a RAG with your own emails]] – building a local-first RAG pipeline so data never leaves your control. [[Paged Out 09]]
 - [[PagedOut_009.pdf#page=14|The cuBLAS transposition trick]] – GPU matrix-multiplication detail relevant to LLM inference performance. [[Paged Out 09]]
 - [[PagedOut_009.pdf#page=15|Trust Me, I'm Compiled]] – Ken Thompson's "trusting trust" applied to AI model supply-chain security. [[Paged Out 09]]
+- [[PagedOut_010.pdf#page=32|The PS5-Based AMD APU Board BC-250 Runs ROCm Now]] – follow-up to the #9 article: kernel, firmware and rocBLAS patches get ROCm, PyTorch and llama.cpp running on the board, with ROCm vs. Vulkan results. [[Paged Out 10]]
 - *Adjacent:* [[PagedOut_006.pdf#page=9|Foundation models and UNIX]] (gluing models into shell pipelines, [[Paged Out 06]]) · [[PagedOut_005.pdf#page=6|GPT in PyTorch]] (a GPT on one page, [[Paged Out 05]])
 
 ### Deployment, serving & LLMOps
