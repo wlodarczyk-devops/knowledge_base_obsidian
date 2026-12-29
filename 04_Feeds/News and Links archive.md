@@ -2,13 +2,13 @@
 type: feed-hub
 source: "[[News and Links digest (Nieuport)]]"
 url: https://github.com/Nieuport/news-and-links
-imported: 2026-12-21
-last_file: 2026-12-21
+imported: 2026-12-29
+last_file: 2026-12-29
 ---
 
 # News and Links archive
 
-Full import of the **"Unusual review of news from the Internet"** digest ([[News and Links digest (Nieuport)]]): **1,155 daily files with 6,176 links**, from 2020-06-14 to 2026-12-21. Each file in `news-and-links/<year>/` lists about 5 links (title + URL), mostly security research, reverse engineering, malware analysis and low-level programming.
+Full import of the **"Unusual review of news from the Internet"** digest ([[News and Links digest (Nieuport)]]): **1,159 daily files with 6,196 links**, from 2020-06-14 to 2026-12-29. Each file in `news-and-links/<year>/` lists about 5 links (title + URL), mostly security research, reverse engineering, malware analysis and low-level programming.
 
 | Year | Files |
 |---|---|
@@ -18,9 +18,9 @@ Full import of the **"Unusual review of news from the Internet"** digest ([[News
 | 2023 | 180 |
 | 2024 | 182 |
 | 2025 | 181 |
-| 2026 | 176 |
+| 2026 | 180 |
 
-**Most-linked sites:** github.com (628), youtube.com (208), righto.com (46), Google Project Zero (36), NCC Group research (35), Trail of Bits (31), Quarkslab (29), Synacktiv (26).
+**Most-linked sites:** github.com (629), youtube.com (209), righto.com (46), Google Project Zero (36), NCC Group research (35), Trail of Bits (31), Quarkslab (29), Synacktiv (27).
 
 ## How to search it
 - **In Obsidian:** `Cmd+Shift+F`, then type e.g. `path:04_Feeds ghidra`. Every file and line that mentions Ghidra appears, and you can click through.

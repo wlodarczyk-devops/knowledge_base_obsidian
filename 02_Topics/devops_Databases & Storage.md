@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # devops_Databases & Storage
@@ -48,6 +48,7 @@ PostgreSQL and friends, running databases on Kubernetes, filesystems and disks, 
 - [[PagedOut_006.pdf#page=73|Implicit Unicode behaviors in database string functions Alexandre ZANNI a.k.a. noraj]] – (pentester @ Synacktiv) · [[Paged Out 06]]
 - [[2025-10-05]] [PostgreSQL SQL injection: Updating data without UPDATE](https://adeadfed.com/posts/updating-postgresql-data-without-update/)
 - [[PagedOut_002_beta2.pdf#page=49|Turing-Complete SQL Injections with SQLVM]] – Keyhan Vakil · [[Paged Out 02]]
+- [[2026-12-29]] [MariaDB Post-Auth RCE](https://brosu.dev/posts/mariadb-postauth-rce/)
 
 ### Filesystems & disks
 - [[2026-05-14]] [Teaching ZFS about time](https://oshogbo.com/blog/86/)

@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [devops]
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # devops_CI-CD & Supply Chain
@@ -84,6 +84,7 @@ Pipelines and the software supply chain: CI basics, GitHub Actions pitfalls, pac
 ### Secrets in repos
 - [[2025-05-02]] [How to scan a full commit history to detect sensitive secrets](https://about.gitlab.com/blog/2025/02/06/how-to-scan-a-full-commit-history-to-detect-sensitive-secrets/)
 - [[2025-09-15]] [Guest Post: How I Scanned all of GitHub’s “Oops Commits” for Leaked Secrets](https://trufflesecurity.com/blog/guest-post-how-i-scanned-all-of-github-s-oops-commits-for-leaked-secrets)
+- [[2026-12-23]] [betterleaks - Find leaked secrets everywhere](https://github.com/betterleaks/betterleaks)
 
 ## My notes
 - 
